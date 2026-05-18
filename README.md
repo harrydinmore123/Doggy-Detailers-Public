@@ -105,4 +105,4 @@ ORM/Querying: Raw mssql with heavy use of Stored Procedures and Table-Valued Par
    Monitoring: Leveraging Azure Application Insights for backend telemetry and error tracking.
    Note on Code Access:
    The source code for these repositories is private for proprietary reasons. However, I am happy to walk through the codebase, architectural diagrams, or provide a live demo during an interview.
-   Contact: [Your Name] – [Your Email/Website/LinkedIn]
+   Contact: Harry Dinmore - Harrydinmore95@gmail.com
